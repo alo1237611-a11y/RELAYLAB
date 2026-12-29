@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RelayLab | Phòng thí nghiệm rơ-le điện từ</title>
+<style>
+:root{--bg:#07111f;--panel:#0d1c30;--panel2:#10243c;--line:#1e4262;--cyan:#42d9ff;--blue:#368cff;--green:#38e0a0;--red:#ff6682;--muted:#9db4ca;--white:#eef8ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#12345a 0,transparent 38%),radial-gradient(ellipse at 90% 20%,#102c45 0,transparent 35%),var(--bg);color:var(--white);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.6}
+header{position:sticky;top:0;z-index:20;background:#07111feF;border-bottom:1px solid #1b3a56;backdrop-filter:blur(14px)}.nav{max-width:1180px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:900;letter-spacing:1px;color:var(--cyan);font-size:20px}.brand span{color:white}.navlinks{display:flex;gap:8px;flex-wrap:wrap}.navlinks a{color:#c5d8e9;text-decoration:none;padding:7px 10px;border-radius:9px;font-size:13px}.navlinks a:hover{background:#153451;color:white}
+main{max-width:1180px;margin:auto;padding:28px 22px 70px}.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:25px;align-items:center;padding:48px 0 35px}.eyebrow{color:var(--cyan);font-weight:800;letter-spacing:2px;font-size:12px}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.08;margin:12px 0}.hero h1 em{font-style:normal;color:var(--cyan)}.lead{color:#b7cadd;max-width:650px}.hero-card,.panel,.info-card{background:linear-gradient(145deg,#102640,#0a192b);border:1px solid var(--line);border-radius:19px;box-shadow:0 18px 55px #0005}.hero-card{padding:25px}.chip{display:inline-block;padding:5px 10px;border:1px solid #25628a;border-radius:99px;color:var(--cyan);font-size:12px;margin:4px}.btn{border:0;border-radius:10px;padding:11px 17px;background:linear-gradient(100deg,#168bd4,#36c9ed);color:#031321;font-weight:850;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}.btn.secondary{background:#183957;color:#d9efff;border:1px solid #2a587b}.btn.off{background:linear-gradient(100deg,#d44869,#ff8294);color:#230711}.btn.small{padding:7px 11px;font-size:13px}.section{padding:34px 0;scroll-margin-top:85px}.section-head{margin-bottom:18px}.section-head h2{font-size:29px;margin:4px 0}.section-head p{color:var(--muted);margin:0}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.panel{padding:22px}.muted{color:var(--muted)}label{display:block;font-size:13px;color:#b8cde0;margin-bottom:6px}input{width:100%;padding:12px 13px;border-radius:10px;border:1px solid #315572;background:#071727;color:white;outline:none}input:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #42d9ff20}.formgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.status{display:flex;align-items:center;gap:8px;font-weight:800}.dot{height:9px;width:9px;border-radius:50%;background:var(--red);box-shadow:0 0 12px currentColor}.dot.on{background:var(--green)}.simwrap{background:#061321;border:1px solid #234a68;border-radius:15px;padding:15px;overflow:hidden}.simwrap svg{width:100%;height:auto;display:block}.wire{stroke:#7895ad;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}.wire.live{stroke:var(--green);filter:drop-shadow(0 0 5px #38e0a0)}.metal{fill:#7895ad;stroke:#b6d4e8;stroke-width:1}.coil{fill:none;stroke:#7895ad;stroke-width:5}.coil.live{stroke:var(--cyan);filter:drop-shadow(0 0 5px #42d9ff)}.simreadout{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:12px}.read{background:#10263b;padding:10px;border-radius:10px;text-align:center}.read b{display:block;color:var(--cyan);font-size:18px}.read span{font-size:11px;color:var(--muted)}.explain{padding:13px 15px;background:#0a2032;border-left:3px solid var(--cyan);border-radius:8px;margin-top:13px}.deep{display:none;margin-top:13px;padding:17px;border:1px solid #276083;border-radius:12px;background:#0b1d30}.deep.show{display:block;animation:fade .25s}@keyframes fade{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}.parts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.part{padding:14px;background:#0a1c2d;border:1px solid #244866;border-radius:12px;text-align:left;color:white;cursor:pointer}.part:hover,.part.active{border-color:var(--cyan);background:#10304a}.part b{display:block;color:var(--cyan);margin-bottom:3px}.detailbox{margin-top:12px;min-height:74px;padding:14px;background:#0a2032;border-radius:10px;color:#c6d9e9}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.info-card{padding:18px}.icon{font-size:26px}.info-card h3{margin:6px 0}.quizq{padding:17px;background:#0a1c2d;border:1px solid #23435e;border-radius:12px;margin:12px 0}.option{display:block;padding:9px 11px;margin:7px 0;border:1px solid #2a4b67;border-radius:9px;cursor:pointer}.option:hover{border-color:var(--cyan)}.option input{width:auto;margin-right:8px;accent-color:#42d9ff}.feedback{margin-top:12px;font-weight:800}.footer{text-align:center;color:#7f9ab2;border-top:1px solid #1b3a56;padding:25px;margin-top:30px;font-size:13px}
+@media(max-width:800px){.hero,.grid2{grid-template-columns:1fr}.grid3,.cards{grid-template-columns:1fr 1fr}.parts{grid-template-columns:1fr 1fr}.nav{align-items:flex-start;flex-direction:column}.hero{padding-top:25px}}
+@media(max-width:520px){main{padding:15px}.grid3,.cards,.parts,.formgrid{grid-template-columns:1fr}.simreadout{grid-template-columns:1fr 1fr}.hero-card,.panel{padding:16px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand">RELAY<span>LAB</span> ⚡</div><nav class="navlinks"><a href="#thongtin">Thông tin</a><a href="#cautao">Cấu tạo</a><a href="#mophong">Mô phỏng</a><a href="#ungdung">Ứng dụng</a><a href="#kiemtra">Kiểm tra</a></nav></div></header>
+<main>
+<section class="hero">
+ <div><div class="eyebrow">ELECTRONICS • INTERACTIVE LEARNING</div><h1>Khám phá <em>Rơ-le điện từ</em></h1><p class="lead">Phòng thí nghiệm điện tử mini: tìm hiểu cấu tạo, quan sát nguyên lý đóng/ngắt, khám phá ứng dụng và kiểm tra kiến thức bằng các thao tác trực tiếp.</p><a class="btn" href="#mophong" style="display:inline-block;text-decoration:none">Bắt đầu mô phỏng ↓</a> <span class="chip">Tương tác trực tiếp</span><span class="chip">Học qua trải nghiệm</span></div>
+ <div class="hero-card"><div class="eyebrow">BÀI THỰC HÀNH ĐIỆN TỬ</div><h2 style="margin:5px 0 15px">Thông tin sinh viên</h2><div class="formgrid"><div><label for="studentName">Họ và tên</label><input id="studentName" placeholder="Nhập họ và tên"></div><div><label for="studentId">Mã sinh viên</label><input id="studentId" placeholder="Nhập mã sinh viên"></div><div><label for="studentClass">Mã lớp</label><input id="studentClass" value="5sddt26a1" readonly></div></div><button class="btn" style="margin-top:14px" onclick="saveStudent()">Lưu thông tin</button><p id="studentMsg" class="muted" style="font-size:13px;margin-bottom:0">Điền thông tin để hiển thị tên trên phiếu học tập.</p></div>
+</section>
+<section id="thongtin" class="section"><div class="section-head"><div class="eyebrow">01 / OVERVIEW</div><h2>Rơ-le điện từ là gì?</h2><p>Khái niệm và vai trò của linh kiện trong mạch điện.</p></div><div class="grid2"><div class="panel"><h3>Khái niệm</h3><p class="muted">Rơ-le điện từ là thiết bị đóng cắt sử dụng lực hút điện từ để điều khiển trạng thái các tiếp điểm. Khi cuộn dây được cấp điện, từ trường sinh ra hút phần ứng, làm các tiếp điểm chuyển trạng thái.</p><h3>Vai trò</h3><p class="muted">Rơ-le cho phép một mạch điều khiển công suất nhỏ đóng/ngắt một mạch khác, đồng thời hỗ trợ điều khiển, tự động hóa và cách ly giữa mạch điều khiển với mạch tải.</p></div><div class="panel"><h3>Thông tin nhanh</h3><div class="grid3"><div class="read"><b>Coil</b><span>Cuộn dây</span></div><div class="read"><b>COM</b><span>Chân chung</span></div><div class="read"><b>NO/NC</b><span>Tiếp điểm</span></div></div><p class="muted">Lưu ý: thông số điện áp cuộn dây, dòng điện và điện áp tiếp điểm phụ thuộc từng mẫu rơ-le. Cần xem datasheet của linh kiện thực tế.</p></div></div></section>
+<section id="cautao" class="section"><div class="section-head"><div class="eyebrow">02 / EXPLORE</div><h2>Khám phá cấu tạo</h2><p>Bấm vào từng bộ phận để xem chức năng.</p></div><div class="panel"><div class="parts">
+<button class="part active" onclick="showPart(0,this)"><b>01 · Cuộn dây</b><span class="muted">Tạo từ trường khi có dòng điện.</span></button>
+<button class="part" onclick="showPart(1,this)"><b>02 · Lõi sắt</b><span class="muted">Dẫn và tập trung từ thông.</span></button>
+<button class="part" onclick="showPart(2,this)"><b>03 · Phần ứng</b><span class="muted">Chuyển động nhờ lực hút từ.</span></button>
+<button class="part" onclick="showPart(3,this)"><b>04 · Lò xo hồi vị</b><span class="muted">Đưa phần ứng về vị trí ban đầu.</span></button>
+<button class="part" onclick="showPart(4,this)"><b>05 · Tiếp điểm</b><span class="muted">Đóng hoặc ngắt mạch điện.</span></button>
+<button class="part" onclick="showPart(5,this)"><b>06 · Vỏ bảo vệ</b><span class="muted">Che chắn và cố định linh kiện.</span></button>
+</div><div class="detailbox" id="partDetail"><b>Cuộn dây:</b> Khi được cấp điện, dòng điện chạy qua cuộn dây tạo ra từ trường, sinh lực hút phần ứng.</div></div></section>
+<section id="mophong" class="section"><div class="section-head"><div class="eyebrow">03 / LIVE SIMULATION</div><h2>Mô phỏng nguyên lý hoạt động</h2><p>Bấm BẬT/TẮT để quan sát cuộn dây và trạng thái tiếp điểm thay đổi.</p></div><div class="panel">
+<div style="display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap"><div class="status"><span id="statusDot" class="dot"></span><span id="statusText">RƠ-LE ĐANG TẮT</span></div><div><button id="toggleBtn" class="btn" onclick="toggleRelay()">⚡ BẬT RƠ-LE</button><button class="btn secondary" onclick="resetRelay()">Đặt lại</button></div></div>
+<div class="simwrap" style="margin-top:15px"><svg viewBox="0 0 760 310" role="img" aria-label="Sơ đồ mô phỏng rơ-le điện từ"><defs><filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<text x="125" y="28" fill="#b9d5e9" font-size="16" text-anchor="middle">CUỘN DÂY ĐIỆN TỪ</text>
+<rect x="50" y="55" width="150" height="170" rx="12" fill="#112c43" stroke="#3a6685" stroke-width="2"/>
+<path id="coilPath" class="coil" d="M85 82 C55 82 55 105 85 105 C115 105 115 128 85 128 C55 128 55 151 85 151 C115 151 115 174 85 174 C55 174 55 197 85 197 L165 197"/>
+<path d="M85 82 L85 65 M165 197 L165 215" class="wire"/>
+<text x="125" y="250" fill="#9db4ca" font-size="13" text-anchor="middle" id="coilLabel">Chưa cấp điện</text>
+<path d="M200 140 H295" class="wire"/>
+<rect x="295" y="65" width="34" height="150" rx="6" fill="#304f68" stroke="#9db4ca"/>
+<text x="312" y="238" fill="#9db4ca" font-size="12" text-anchor="middle">Lõi sắt</text>
+<path d="M329 135 L450 135" stroke="#9db4ca" stroke-width="10" stroke-linecap="round" id="armature"/>
+<text x="390" y="105" fill="#9db4ca" font-size="13" text-anchor="middle">Phần ứng</text>
+<circle cx="485" cy="135" r="8" fill="#8da9bd"/>
+<path d="M485 135 L620 135" class="wire" id="noWire"/>
+<circle cx="620" cy="135" r="8" fill="#42d9ff"/>
+<text x="550" y="105" fill="#b9d5e9" font-size="14" text-anchor="middle">NO – thường mở</text>
+<path d="M485 135 L535 215 L620 215" class="wire" id="ncWire"/>
+<circle cx="620" cy="215" r="8" fill="#42d9ff"/>
+<text x="550" y="250" fill="#b9d5e9" font-size="14" text-anchor="middle">NC – thường đóng</text>
+<text x="690" y="145" fill="#9db4ca" font-size="12">Tải</text>
+<path d="M620 135 H680 M620 215 H680" stroke="#7895ad" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="380" y="292" fill="#789ab5" font-size="12" text-anchor="middle">Sơ đồ nguyên lý minh họa – không dùng để đấu nối thiết bị thật</text></svg>
+<div class="simreadout"><div class="read"><b id="voltageRead">0 V</b><span>Điện áp cuộn dây (giả lập)</span></div><div class="read"><b id="noRead">MỞ</b><span>Tiếp điểm NO</span></div><div class="read"><b id="ncRead">ĐÓNG</b><span>Tiếp điểm NC</span></div></div></div>
+<div class="explain" id="simExplain">Cuộn dây chưa được cấp điện nên chưa tạo từ trường. Lò xo giữ phần ứng ở vị trí ban đầu: NO mở, NC đóng.</div>
+<button class="btn secondary small" style="margin-top:13px" onclick="toggleDeep('deepPrinciple')">Tìm hiểu kỹ hơn về nguyên lý ↓</button>
+<div class="deep" id="deepPrinciple"><h3>Giải thích chi tiết từng giai đoạn</h3><ol><li><b>Cấp điện cho cuộn dây:</b> Dòng điện chạy qua các vòng dây và tạo ra từ trường.</li><li><b>Sinh lực hút điện từ:</b> Từ trường tập trung qua lõi sắt, tạo lực hút kéo phần ứng.</li><li><b>Chuyển trạng thái tiếp điểm:</b> Cơ cấu chuyển động làm NO đóng và NC mở (đối với loại rơ-le chuyển đổi SPDT thông dụng).</li><li><b>Ngắt nguồn:</b> Từ trường suy giảm, lực hút mất đi.</li><li><b>Hồi vị:</b> Lò xo đưa phần ứng về trạng thái ban đầu: NO mở, NC đóng.</li></ol><p class="muted">Đây là mô hình nguyên lý đơn giản hóa. Cấu trúc và trạng thái chân thực tế cần đối chiếu sơ đồ của từng loại rơ-le.</p></div>
+</div></section>
+<section id="ungdung" class="section"><div class="section-head"><div class="eyebrow">04 / REAL WORLD</div><h2>Ứng dụng trong thực tế</h2><p>Chọn một ứng dụng để xem rơ-le được sử dụng như thế nào.</p></div><div class="cards">
+<div class="info-card"><div class="icon">🏭</div><h3>Điều khiển công nghiệp</h3><p class="muted">Dùng trong mạch điều khiển máy móc, contactor và hệ thống tự động hóa.</p><button class="btn secondary small" onclick="toggleDeep('app1')">Tìm hiểu thêm</button><div class="deep" id="app1">Tín hiệu điều khiển có thể kích hoạt cuộn dây rơ-le, từ đó đóng/ngắt một mạch khác theo yêu cầu điều khiển.</div></div>
+<div class="info-card"><div class="icon">🚗</div><h3>Hệ thống ô tô</h3><p class="muted">Hỗ trợ điều khiển còi, đèn, quạt làm mát và một số tải điện.</p><button class="btn secondary small" onclick="toggleDeep('app2')">Tìm hiểu thêm</button><div class="deep" id="app2">Rơ-le giúp công tắc hoặc mạch điều khiển dòng nhỏ điều khiển tải có dòng lớn hơn, nếu chọn đúng định mức.</div></div>
+<div class="info-card"><div class="icon">🏠</div><h3>Thiết bị gia dụng</h3><p class="muted">Có thể xuất hiện trong bộ điều khiển máy bơm, máy lạnh và các thiết bị tự động.</p><button class="btn secondary small" onclick="toggleDeep('app3')">Tìm hiểu thêm</button><div class="deep" id="app3">Bộ điều khiển gửi tín hiệu đến cuộn dây; tiếp điểm rơ-le thay đổi trạng thái để cấp hoặc ngắt nguồn cho tải.</div></div>
+</div></section>
+<section class="section" id="kiemtra"><div class="section-head"><div class="eyebrow">05 / KNOWLEDGE CHECK</div><h2>Thử thách kiến thức</h2><p>Chọn đáp án và bấm kiểm tra để nhận kết quả.</p></div><div class="panel" id="quiz">
+<div class="quizq"><b>1. Bộ phận nào tạo ra từ trường khi rơ-le được cấp điện?</b><label class="option"><input type="radio" name="q1" value="a"> Phần ứng</label><label class="option"><input type="radio" name="q1" value="b"> Cuộn dây</label><label class="option"><input type="radio" name="q1" value="c"> Vỏ bảo vệ</label></div>
+<div class="quizq"><b>2. Với rơ-le chuyển đổi SPDT thông dụng, khi cuộn dây chưa cấp điện thì trạng thái thường là?</b><label class="option"><input type="radio" name="q2" value="a"> NO đóng, NC mở</label><label class="option"><input type="radio" name="q2" value="b"> Cả hai đều đóng</label><label class="option"><input type="radio" name="q2" value="c"> NO mở, NC đóng</label></div>
+<div class="quizq"><b>3. Bộ phận nào đưa phần ứng trở về vị trí ban đầu khi ngắt điện?</b><label class="option"><input type="radio" name="q3" value="a"> Lò xo hồi vị</label><label class="option"><input type="radio" name="q3" value="b"> Tiếp điểm NO</label><label class="option"><input type="radio" name="q3" value="c"> Vỏ bảo vệ</label></div>
+<button class="btn" onclick="gradeQuiz()">Chấm điểm</button> <button class="btn secondary" onclick="resetQuiz()">Làm lại</button><div class="feedback" id="quizResult" aria-live="polite"></div></div></section>
+<section class="section"><div class="panel" style="text-align:center"><div class="eyebrow">END OF MODULE</div><h2>Hoàn thành bài tìm hiểu rơ-le điện từ!</h2><p class="muted">Hãy thử bật/tắt mô phỏng thêm một lần và kiểm tra lại kiến thức của bạn.</p><a href="#top" class="btn" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">Quay lại đầu trang ↑</a></div></section>
+<div class="footer">RELAYLAB · WEBSITE HỌC TẬP TƯƠNG TÁC VỀ RƠ-LE ĐIỆN TỪ<br>Thông tin mô phỏng phục vụ mục đích học tập. Không thay thế tài liệu kỹ thuật của nhà sản xuất.</div>
+</main>
+<script>
+let relayOn=false;
+function toggleRelay(){relayOn=!relayOn;renderRelay()}
+function resetRelay(){relayOn=false;renderRelay()}
+function renderRelay(){
+ const on=relayOn;
+ document.getElementById('statusDot').classList.toggle('on',on);
+ document.getElementById('statusText').textContent=on?'RƠ-LE ĐANG HOẠT ĐỘNG':'RƠ-LE ĐANG TẮT';
+ const btn=document.getElementById('toggleBtn');btn.textContent=on?'⏻ TẮT RƠ-LE':'⚡ BẬT RƠ-LE';btn.classList.toggle('off',on);
+ document.getElementById('coilPath').classList.toggle('live',on);
+ document.getElementById('coilLabel').textContent=on?'Đang có dòng điện':'Chưa cấp điện';
+ document.getElementById('armature').setAttribute('transform',on?'translate(0,-18)':'translate(0,0)');
+ document.getElementById('noWire').classList.toggle('live',on);
+ document.getElementById('ncWire').classList.toggle('live',!on);
+ document.getElementById('voltageRead').textContent=on?'12 V*':'0 V';
+ document.getElementById('noRead').textContent=on?'ĐÓNG':'MỞ';
+ document.getElementById('ncRead').textContent=on?'MỞ':'ĐÓNG';
+ document.getElementById('simExplain').textContent=on?'Cuộn dây được cấp điện (giả lập 12 V), tạo từ trường và hút phần ứng. Tiếp điểm NO đóng, NC mở.':'Cuộn dây chưa được cấp điện nên chưa tạo từ trường. Lò xo giữ phần ứng ở vị trí ban đầu: NO mở, NC đóng.';
+}
+const partTexts=[
+'<b>Cuộn dây:</b> Khi được cấp điện, dòng điện chạy qua cuộn dây tạo ra từ trường, sinh lực hút phần ứng.',
+'<b>Lõi sắt:</b> Là đường dẫn từ thông, giúp tập trung từ trường để tạo lực hút tác động lên phần ứng.',
+'<b>Phần ứng:</b> Là bộ phận cơ khí có thể dịch chuyển dưới tác dụng của lực hút điện từ, làm thay đổi trạng thái tiếp điểm.',
+'<b>Lò xo hồi vị:</b> Tạo lực đưa phần ứng trở lại vị trí ban đầu khi cuộn dây mất điện.',
+'<b>Tiếp điểm:</b> Các tiếp điểm COM, NO và NC tạo đường dẫn hoặc ngắt mạch điện tùy trạng thái của rơ-le.',
+'<b>Vỏ bảo vệ:</b> Bao bọc, cố định các chi tiết bên trong và hỗ trợ bảo vệ cơ cấu khỏi tác động bên ngoài.'
+];
+function showPart(i,el){document.querySelectorAll('.part').forEach(x=>x.classList.remove('active'));el.classList.add('active');document.getElementById('partDetail').innerHTML=partTexts[i]}
+function toggleDeep(id){document.getElementById(id).classList.toggle('show')}
+function saveStudent(){let n=document.getElementById('studentName').value.trim(),s=document.getElementById('studentId').value.trim(),c=document.getElementById('studentClass').value;let msg=document.getElementById('studentMsg');if(!n||!s){msg.textContent='Vui lòng nhập đầy đủ họ tên và mã sinh viên.';msg.style.color='#ff8294';return}msg.textContent='Đã lưu thông tin: '+n+' · MSSV: '+s+' · Mã lớp: '+c;msg.style.color='#38e0a0'}
+function gradeQuiz(){let answers={q1:'b',q2:'c',q3:'a'},score=0;for(let q in answers){let chosen=document.querySelector('input[name="'+q+'"]:checked');if(chosen&&chosen.value===answers[q])score++}let result=document.getElementById('quizResult');result.textContent='Kết quả: '+score+'/3 câu đúng — '+Math.round(score/3*10*10)/10+'/10 điểm.';result.style.color=score===3?'#38e0a0':'#42d9ff'}
+function resetQuiz(){document.querySelectorAll('#quiz input').forEach(x=>x.checked=false);document.getElementById('quizResult').textContent=''}
+</script>
+</body></html>
